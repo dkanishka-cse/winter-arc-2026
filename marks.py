@@ -26,6 +26,6 @@ else:
 print("Name:",name)
 print("Total:",total)
 print("Average:",average)
-print(Grade:",grade)
+print("Grade:",grade)
 
 
